@@ -1,0 +1,8 @@
+saat 03:00  çap hatası ±0%  -> sızıntısız model artığı RMSE 0.004 m (en çok 0.005); toplam talep 17.6 L/s
+saat 03:00  çap hatası ±10%  -> sızıntısız model artığı RMSE 0.025 m (en çok 0.052); toplam talep 17.7 L/s
+saat 08:00  çap hatası ±0%  -> sızıntısız model artığı RMSE 0.018 m (en çok 0.027); toplam talep 63.1 L/s
+saat 08:00  çap hatası ±10%  -> sızıntısız model artığı RMSE 0.110 m (en çok 0.242); toplam talep 63.5 L/s
+saat 13:00  çap hatası ±0%  -> sızıntısız model artığı RMSE 0.019 m (en çok 0.029); toplam talep 65.1 L/s
+saat 13:00  çap hatası ±10%  -> sızıntısız model artığı RMSE 0.116 m (en çok 0.256); toplam talep 65.5 L/s
+saat 20:00  çap hatası ±0%  -> sızıntısız model artığı RMSE 0.017 m (en çok 0.026); toplam talep 60.2 L/s
+saat 20:00  çap hatası ±10%  -> sızıntısız model artığı RMSE 0.104 m (en çok 0.228); toplam talep 60.6 L/s
